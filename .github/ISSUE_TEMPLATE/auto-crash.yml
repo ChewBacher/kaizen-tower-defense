@@ -1,0 +1,16 @@
+name: Auto-captured crash (do not file manually)
+description: This template is filled in automatically by the game. Don't use it for manual reports.
+labels: [auto, kind:fatal, auto-unverified]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This template exists for the bug-report Edge Function to use programmatically.**
+        If you arrived here as a human looking to report a problem, please go back and
+        choose **Bug report** instead.
+  - type: textarea
+    id: stack
+    attributes:
+      label: Stack trace
+    validations:
+      required: true

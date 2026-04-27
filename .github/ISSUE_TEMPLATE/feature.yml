@@ -1,0 +1,20 @@
+name: Feature request
+description: An idea for a new feature or change to existing behaviour.
+labels: [feature]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      placeholder: I want to be able to save mid-game so I can continue a long run later.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you like to see?
+      placeholder: A "Save & Quit" button on the pause menu that resumes the run on next launch.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

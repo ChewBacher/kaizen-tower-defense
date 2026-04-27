@@ -1,0 +1,32 @@
+name: Bug report
+description: Something broken or behaving unexpectedly that you can describe.
+labels: [kind:user]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Be specific — include the screen you were on, what you were doing, and what you expected vs. what you saw.
+      placeholder: I tapped Build → selected Cannon → tried to place it on a road tile. The placement preview snapped to the tile but the tower never appeared. No error message.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      description: Phone model + Android version (Settings → About phone).
+      placeholder: Pixel 8 Pro · Android 14
+  - type: input
+    id: build-version
+    attributes:
+      label: Build version
+      description: Visible in the app's Settings → About (or just leave blank if unknown).
+      placeholder: v0.4.2 (abc1234)
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce (if known)
+      placeholder: |
+        1. Start a new game
+        2. Wait for wave 1 to finish
+        3. ...
